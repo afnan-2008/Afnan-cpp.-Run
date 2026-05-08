@@ -1,0 +1,12 @@
+# Bank System (C++)
+
+Simple bank management system that allows users to create accounts, deposit money, withdraw money, and check balances.
+
+## Features
+- Create account
+- Deposit money
+- Withdraw money
+- Show balances
+
+## How to run
+Compile and run the C++ code using any compiler, then follow the menu instructions.
